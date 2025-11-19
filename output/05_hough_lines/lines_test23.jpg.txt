@@ -1,0 +1,5 @@
+Line 0: rho=649.00, theta=0.72 rad
+Line 1: rho=651.00, theta=0.72 rad
+Line 2: rho=654.00, theta=0.73 rad
+Line 3: rho=660.00, theta=0.68 rad
+Line 4: rho=664.00, theta=0.70 rad
